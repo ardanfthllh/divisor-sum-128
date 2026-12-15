@@ -71,7 +71,7 @@ def fac(n, k, d):
         fac(n // f, k, d)
 
 
-def sigma(n):
+def sigma(n):  # exact divisor sum
     if n < 2:
         return n
     m = n
